@@ -1,24 +1,25 @@
 # task-guide
 
-Esta skill registra o trabalho de engenharia em arquivos numerados na pasta `tasks/`. O texto segue as regras ASD-STE100 na língua do usuário.
+This skill records engineering work in numbered files in the `tasks/` folder.
+The text follows the ASD-STE100 writing rules in the user's language.
 
-## Instalação
+## Installation
 
-Clone o repositório na pasta de skills do seu agente:
+Clone the repository into your agent's skills folder:
 
 ```bash
 git clone git@github.com:naoeosavio/task-guide.git ~/.claude/skills/task-guide
 ```
 
-Se o seu agente usa outra pasta, altere o caminho.
+If your agent uses a different folder, change the path.
 
-## Atualização
+## Update
 
 ```bash
 git -C ~/.claude/skills/task-guide pull
 ```
 
-## Estrutura
+## Structure
 
-- `SKILL.md`: as regras principais da skill.
-- `references/`: os detalhes que o agente lê quando precisa.
+- `SKILL.md`: the main skill rules.
+- `references/`: the details the agent reads when needed.
