@@ -10,13 +10,11 @@ description: >
   code, several sessions, or a design decision worth remembering. Use it
   whenever the user asks to implement, build, add, or fix something,
   requests a refactor, or describes work that will take several steps — even
-  if they never say "task" or "checklist." It also governs experiments
-  that compare complete alternatives: implement, test, and save each
-  alternative, then measure all together in one final round and decide
-  (`references/experiment-template.md`). Also use it whenever the user
+  if they never say "task" or "checklist." Also use it whenever the user
   references an existing task file, asks what's left, or resumes prior work
   — read that file via this skill before answering. For small work, keep an
-  internal checklist and create no file unless a problem appears.
+  internal checklist and create no file unless a problem appears. Also use
+  it to compare alternatives or benchmark another approach.
 ---
 
 # Task Guide
@@ -35,7 +33,7 @@ Read the matching template before creating a new task file, and
 |-----------------------------------------------|------------------------------------|
 | Building something new / changing behavior    | `references/feature-template.md`  |
 | Diagnosing and fixing a bug                   | `references/bugfix-template.md`   |
-| Comparing complete alternatives (experiment)  | `references/experiment-template.md` |
+| Comparing alternatives by measurement         | `references/experiment-template.md` |
 
 A task can start as a feature and grow a bugfix section inside it later (see
 "When a shipped phase turns out to have a bug" below) — that doesn't require
@@ -113,7 +111,7 @@ subtask is `task-007-1-lock-api.md`.
 
 ## Structure the file
 
-Use the matching template (feature or bugfix, see table above) as the
+Use the matching template (see table above) as the
 skeleton. Every task file has:
 
 1. **Status** — `IN PROGRESS` / `DONE` / `BLOCKED` / `SUPERSEDED`, with the
@@ -261,6 +259,25 @@ whatever the project calls it) once more end-to-end, flip Status to `DONE`,
 write the `Completed` date, and write one closing line in **Current State** summarizing the outcome —
 what passed, what pre-existing issues were excluded, and any manual
 verification performed.
+
+## Experiments
+
+Use `references/experiment-template.md` when the user asks to implement and
+compare two or more alternatives by measurement. The template has the full
+rules.
+
+- The user decides the estimate, the metrics, and the list of alternatives.
+  If the user does not decide, the agent decides and records the choice.
+- Save all the alternatives first. Then measure them all together.
+- An alternative does not stay in the main tree. Save it in its own ref.
+- The number of alternative phases alone is not a reason to split the task.
+
+When the user asks for more alternatives, continue the same task file:
+
+1. Set Status to `IN PROGRESS`.
+2. Move the `Completed` date to the Decisions Log.
+3. Add the prompt, the rows, and the phases.
+4. Run the full final round again.
 
 ## Status and relationships
 
