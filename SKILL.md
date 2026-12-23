@@ -10,7 +10,10 @@ description: >
   code, several sessions, or a design decision worth remembering. Use it
   whenever the user asks to implement, build, add, or fix something,
   requests a refactor, or describes work that will take several steps — even
-  if they never say "task" or "checklist." Also use it whenever the user
+  if they never say "task" or "checklist." It also governs experiments
+  that compare complete alternatives: implement, test, and save each
+  alternative, then measure all together in one final round and decide
+  (`references/experiment-template.md`). Also use it whenever the user
   references an existing task file, asks what's left, or resumes prior work
   — read that file via this skill before answering. For small work, keep an
   internal checklist and create no file unless a problem appears.
@@ -32,6 +35,7 @@ Read the matching template before creating a new task file, and
 |-----------------------------------------------|------------------------------------|
 | Building something new / changing behavior    | `references/feature-template.md`  |
 | Diagnosing and fixing a bug                   | `references/bugfix-template.md`   |
+| Comparing complete alternatives (experiment)  | `references/experiment-template.md` |
 
 A task can start as a feature and grow a bugfix section inside it later (see
 "When a shipped phase turns out to have a bug" below) — that doesn't require
